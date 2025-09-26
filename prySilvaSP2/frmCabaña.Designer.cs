@@ -3,12 +3,12 @@
     partial class frmCabaña
     {
         /// <summary>
-        ///  Required designer variable.
+        /// Required designer variable.
         /// </summary>
         private System.ComponentModel.IContainer components = null;
 
         /// <summary>
-        ///  Clean up any resources being used.
+        /// Clean up any resources being used.
         /// </summary>
         /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
@@ -23,286 +23,307 @@
         #region Windows Form Designer generated code
 
         /// <summary>
-        ///  Required method for Designer support - do not modify
-        ///  the contents of this method with the code editor.
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
         /// </summary>
         private void InitializeComponent()
         {
-            mrcTipos = new Panel();
-            label1 = new Label();
-            lblTipos = new Label();
-            lblTiposs = new Label();
-            lblTipo = new Label();
-            lstTipo = new ComboBox();
-            lblPersonas = new Label();
-            lstPersonas = new ComboBox();
-            lblDias = new Label();
+            gbTipo = new GroupBox();
             txtDias = new TextBox();
-            lblAdicionales = new Label();
-            panel1 = new Panel();
-            chkCocina = new CheckBox();
-            chkHeladera = new CheckBox();
+            lblDias = new Label();
+            cmbPersonas = new ComboBox();
+            lblPersonas = new Label();
+            cmbTipo = new ComboBox();
+            lblTipo = new Label();
+            gbAdicionales = new GroupBox();
             chkTelevisor = new CheckBox();
-            panel2 = new Panel();
-            lblPago = new Label();
-            radioButton1 = new RadioButton();
-            radioButton2 = new RadioButton();
-            label3 = new Label();
-            comboBox1 = new ComboBox();
-            mrcTipos.SuspendLayout();
-            panel1.SuspendLayout();
-            panel2.SuspendLayout();
+            chkHeladera = new CheckBox();
+            chkCocina = new CheckBox();
+            gbPago = new GroupBox();
+            cmbTarjeta = new ComboBox();
+            lblTarjeta = new Label();
+            optTarjeta = new RadioButton();
+            optEfectivo = new RadioButton();
+            gbTitular = new GroupBox();
+            txtTelefonos = new TextBox();
+            txtNombre = new TextBox();
+            lblTelefonos = new Label();
+            lblNombre = new Label();
+            cmdAceptar = new Button();
+            gbTipo.SuspendLayout();
+            gbAdicionales.SuspendLayout();
+            gbPago.SuspendLayout();
+            gbTitular.SuspendLayout();
             SuspendLayout();
             // 
-            // mrcTipos
+            // gbTipo
             // 
-            mrcTipos.Controls.Add(txtDias);
-            mrcTipos.Controls.Add(lblDias);
-            mrcTipos.Controls.Add(lstPersonas);
-            mrcTipos.Controls.Add(lblPersonas);
-            mrcTipos.Controls.Add(lstTipo);
-            mrcTipos.Controls.Add(lblTipo);
-            mrcTipos.Controls.Add(lblTipos);
-            mrcTipos.Controls.Add(label1);
-            mrcTipos.Location = new Point(12, 41);
-            mrcTipos.Name = "mrcTipos";
-            mrcTipos.Size = new Size(605, 72);
-            mrcTipos.TabIndex = 0;
+            gbTipo.Controls.Add(txtDias);
+            gbTipo.Controls.Add(lblDias);
+            gbTipo.Controls.Add(cmbPersonas);
+            gbTipo.Controls.Add(lblPersonas);
+            gbTipo.Controls.Add(cmbTipo);
+            gbTipo.Controls.Add(lblTipo);
+            gbTipo.Location = new Point(12, 12);
+            gbTipo.Name = "gbTipo";
+            gbTipo.Size = new Size(550, 100);
+            gbTipo.TabIndex = 0;
+            gbTipo.TabStop = false;
+            gbTipo.Text = "Tipo de Cabaña";
             // 
-            // label1
+            // txtDias
             // 
-            label1.AutoSize = true;
-            label1.Location = new Point(15, -17);
-            label1.Name = "label1";
-            label1.Size = new Size(38, 15);
-            label1.TabIndex = 0;
-            label1.Text = "label1";
-            // 
-            // lblTipos
-            // 
-            lblTipos.AutoSize = true;
-            lblTipos.Location = new Point(12, -17);
-            lblTipos.Name = "lblTipos";
-            lblTipos.Size = new Size(89, 15);
-            lblTipos.TabIndex = 1;
-            lblTipos.Text = "Tipo de Cabaña";
-            // 
-            // lblTiposs
-            // 
-            lblTiposs.AutoSize = true;
-            lblTiposs.Location = new Point(27, 32);
-            lblTiposs.Name = "lblTiposs";
-            lblTiposs.Size = new Size(89, 15);
-            lblTiposs.TabIndex = 1;
-            lblTiposs.Text = "Tipo de Cabaña";
-            // 
-            // lblTipo
-            // 
-            lblTipo.AutoSize = true;
-            lblTipo.Location = new Point(37, 26);
-            lblTipo.Name = "lblTipo";
-            lblTipo.Size = new Size(30, 15);
-            lblTipo.TabIndex = 2;
-            lblTipo.Text = "Tipo";
-            // 
-            // lstTipo
-            // 
-            lstTipo.FormattingEnabled = true;
-            lstTipo.Location = new Point(87, 22);
-            lstTipo.Name = "lstTipo";
-            lstTipo.Size = new Size(129, 23);
-            lstTipo.TabIndex = 3;
-            // 
-            // lblPersonas
-            // 
-            lblPersonas.AutoSize = true;
-            lblPersonas.Location = new Point(257, 26);
-            lblPersonas.Name = "lblPersonas";
-            lblPersonas.Size = new Size(54, 15);
-            lblPersonas.TabIndex = 4;
-            lblPersonas.Text = "Personas";
-            // 
-            // lstPersonas
-            // 
-            lstPersonas.FormattingEnabled = true;
-            lstPersonas.Location = new Point(326, 22);
-            lstPersonas.Name = "lstPersonas";
-            lstPersonas.Size = new Size(79, 23);
-            lstPersonas.TabIndex = 5;
+            txtDias.Location = new Point(451, 44);
+            txtDias.Name = "txtDias";
+            txtDias.Size = new Size(70, 23);
+            txtDias.TabIndex = 5;
+            txtDias.TextChanged += txtDias_TextChanged;
             // 
             // lblDias
             // 
             lblDias.AutoSize = true;
-            lblDias.Location = new Point(455, 26);
+            lblDias.Location = new Point(416, 47);
             lblDias.Name = "lblDias";
             lblDias.Size = new Size(29, 15);
-            lblDias.TabIndex = 6;
+            lblDias.TabIndex = 4;
             lblDias.Text = "Días";
             // 
-            // txtDias
+            // cmbPersonas
             // 
-            txtDias.Location = new Point(506, 22);
-            txtDias.Name = "txtDias";
-            txtDias.Size = new Size(53, 23);
-            txtDias.TabIndex = 7;
+            cmbPersonas.FormattingEnabled = true;
+            cmbPersonas.Location = new Point(297, 44);
+            cmbPersonas.Name = "cmbPersonas";
+            cmbPersonas.Size = new Size(71, 23);
+            cmbPersonas.TabIndex = 3;
             // 
-            // lblAdicionales
+            // lblPersonas
             // 
-            lblAdicionales.AutoSize = true;
-            lblAdicionales.Location = new Point(15, 0);
-            lblAdicionales.Name = "lblAdicionales";
-            lblAdicionales.Size = new Size(68, 15);
-            lblAdicionales.TabIndex = 2;
-            lblAdicionales.Text = "Adicionales";
-            lblAdicionales.Click += label2_Click;
+            lblPersonas.AutoSize = true;
+            lblPersonas.Location = new Point(237, 47);
+            lblPersonas.Name = "lblPersonas";
+            lblPersonas.Size = new Size(54, 15);
+            lblPersonas.TabIndex = 2;
+            lblPersonas.Text = "Personas";
             // 
-            // panel1
+            // cmbTipo
             // 
-            panel1.Controls.Add(chkTelevisor);
-            panel1.Controls.Add(chkHeladera);
-            panel1.Controls.Add(chkCocina);
-            panel1.Controls.Add(lblAdicionales);
-            panel1.Location = new Point(12, 148);
-            panel1.Name = "panel1";
-            panel1.Size = new Size(200, 141);
-            panel1.TabIndex = 3;
-            panel1.Paint += panel1_Paint;
+            cmbTipo.FormattingEnabled = true;
+            cmbTipo.Location = new Point(56, 44);
+            cmbTipo.Name = "cmbTipo";
+            cmbTipo.Size = new Size(148, 23);
+            cmbTipo.TabIndex = 1;
+            cmbTipo.SelectedIndexChanged += cmbTipo_SelectedIndexChanged;
             // 
-            // chkCocina
+            // lblTipo
             // 
-            chkCocina.AutoSize = true;
-            chkCocina.Location = new Point(21, 40);
-            chkCocina.Name = "chkCocina";
-            chkCocina.Size = new Size(63, 19);
-            chkCocina.TabIndex = 3;
-            chkCocina.Text = "Cocina";
-            chkCocina.UseVisualStyleBackColor = true;
+            lblTipo.AutoSize = true;
+            lblTipo.Location = new Point(20, 47);
+            lblTipo.Name = "lblTipo";
+            lblTipo.Size = new Size(30, 15);
+            lblTipo.TabIndex = 0;
+            lblTipo.Text = "Tipo";
             // 
-            // chkHeladera
+            // gbAdicionales
             // 
-            chkHeladera.AutoSize = true;
-            chkHeladera.Location = new Point(21, 65);
-            chkHeladera.Name = "chkHeladera";
-            chkHeladera.Size = new Size(73, 19);
-            chkHeladera.TabIndex = 4;
-            chkHeladera.Text = "Heladera";
-            chkHeladera.UseVisualStyleBackColor = true;
+            gbAdicionales.Controls.Add(chkTelevisor);
+            gbAdicionales.Controls.Add(chkHeladera);
+            gbAdicionales.Controls.Add(chkCocina);
+            gbAdicionales.Location = new Point(12, 118);
+            gbAdicionales.Name = "gbAdicionales";
+            gbAdicionales.Size = new Size(178, 134);
+            gbAdicionales.TabIndex = 1;
+            gbAdicionales.TabStop = false;
+            gbAdicionales.Text = "Adicionales";
             // 
             // chkTelevisor
             // 
             chkTelevisor.AutoSize = true;
-            chkTelevisor.Location = new Point(21, 90);
+            chkTelevisor.Location = new Point(30, 84);
             chkTelevisor.Name = "chkTelevisor";
             chkTelevisor.Size = new Size(71, 19);
-            chkTelevisor.TabIndex = 4;
-            chkTelevisor.Text = "Televisor";
+            chkTelevisor.TabIndex = 2;
+            chkTelevisor.Text = "&Televisor";
             chkTelevisor.UseVisualStyleBackColor = true;
             // 
-            // panel2
+            // chkHeladera
             // 
-            panel2.Controls.Add(comboBox1);
-            panel2.Controls.Add(label3);
-            panel2.Controls.Add(radioButton2);
-            panel2.Controls.Add(radioButton1);
-            panel2.Location = new Point(237, 148);
-            panel2.Name = "panel2";
-            panel2.Size = new Size(380, 141);
-            panel2.TabIndex = 4;
+            chkHeladera.AutoSize = true;
+            chkHeladera.Location = new Point(30, 59);
+            chkHeladera.Name = "chkHeladera";
+            chkHeladera.Size = new Size(73, 19);
+            chkHeladera.TabIndex = 1;
+            chkHeladera.Text = "&Heladera";
+            chkHeladera.UseVisualStyleBackColor = true;
             // 
-            // lblPago
+            // chkCocina
             // 
-            lblPago.AutoSize = true;
-            lblPago.Location = new Point(285, 139);
-            lblPago.Name = "lblPago";
-            lblPago.Size = new Size(87, 15);
-            lblPago.TabIndex = 0;
-            lblPago.Text = "Forma de Pago";
-            lblPago.Click += label2_Click_1;
+            chkCocina.AutoSize = true;
+            chkCocina.Location = new Point(30, 34);
+            chkCocina.Name = "chkCocina";
+            chkCocina.Size = new Size(63, 19);
+            chkCocina.TabIndex = 0;
+            chkCocina.Text = "&Cocina";
+            chkCocina.UseVisualStyleBackColor = true;
             // 
-            // radioButton1
+            // gbPago
             // 
-            radioButton1.AutoSize = true;
-            radioButton1.Location = new Point(32, 39);
-            radioButton1.Name = "radioButton1";
-            radioButton1.Size = new Size(94, 19);
-            radioButton1.TabIndex = 0;
-            radioButton1.TabStop = true;
-            radioButton1.Text = "radioButton1";
-            radioButton1.UseVisualStyleBackColor = true;
+            gbPago.Controls.Add(cmbTarjeta);
+            gbPago.Controls.Add(lblTarjeta);
+            gbPago.Controls.Add(optTarjeta);
+            gbPago.Controls.Add(optEfectivo);
+            gbPago.Location = new Point(196, 118);
+            gbPago.Name = "gbPago";
+            gbPago.Size = new Size(366, 134);
+            gbPago.TabIndex = 2;
+            gbPago.TabStop = false;
+            gbPago.Text = "Forma de Pago";
             // 
-            // radioButton2
+            // cmbTarjeta
             // 
-            radioButton2.AutoSize = true;
-            radioButton2.Location = new Point(32, 65);
-            radioButton2.Name = "radioButton2";
-            radioButton2.Size = new Size(94, 19);
-            radioButton2.TabIndex = 1;
-            radioButton2.TabStop = true;
-            radioButton2.Text = "radioButton2";
-            radioButton2.UseVisualStyleBackColor = true;
+            cmbTarjeta.FormattingEnabled = true;
+            cmbTarjeta.Location = new Point(127, 94);
+            cmbTarjeta.Name = "cmbTarjeta";
+            cmbTarjeta.Size = new Size(210, 23);
+            cmbTarjeta.TabIndex = 3;
             // 
-            // label3
+            // lblTarjeta
             // 
-            label3.AutoSize = true;
-            label3.Location = new Point(181, 67);
-            label3.Name = "label3";
-            label3.Size = new Size(38, 15);
-            label3.TabIndex = 2;
-            label3.Text = "label3";
+            lblTarjeta.AutoSize = true;
+            lblTarjeta.Location = new Point(127, 63);
+            lblTarjeta.Name = "lblTarjeta";
+            lblTarjeta.Size = new Size(46, 15);
+            lblTarjeta.TabIndex = 2;
+            lblTarjeta.Text = "Tarjetas";
             // 
-            // comboBox1
+            // optTarjeta
             // 
-            comboBox1.FormattingEnabled = true;
-            comboBox1.Location = new Point(181, 99);
-            comboBox1.Name = "comboBox1";
-            comboBox1.Size = new Size(177, 23);
-            comboBox1.TabIndex = 3;
+            optTarjeta.AutoSize = true;
+            optTarjeta.Location = new Point(26, 59);
+            optTarjeta.Name = "optTarjeta";
+            optTarjeta.Size = new Size(59, 19);
+            optTarjeta.TabIndex = 1;
+            optTarjeta.TabStop = true;
+            optTarjeta.Text = "&Tarjeta";
+            optTarjeta.UseVisualStyleBackColor = true;
+            optTarjeta.CheckedChanged += optTarjeta_CheckedChanged;
+            // 
+            // optEfectivo
+            // 
+            optEfectivo.AutoSize = true;
+            optEfectivo.Location = new Point(26, 34);
+            optEfectivo.Name = "optEfectivo";
+            optEfectivo.Size = new Size(67, 19);
+            optEfectivo.TabIndex = 0;
+            optEfectivo.TabStop = true;
+            optEfectivo.Text = "&Efectivo";
+            optEfectivo.UseVisualStyleBackColor = true;
+            optEfectivo.CheckedChanged += optEfectivo_CheckedChanged;
+            // 
+            // gbTitular
+            // 
+            gbTitular.Controls.Add(txtTelefonos);
+            gbTitular.Controls.Add(txtNombre);
+            gbTitular.Controls.Add(lblTelefonos);
+            gbTitular.Controls.Add(lblNombre);
+            gbTitular.Location = new Point(12, 258);
+            gbTitular.Name = "gbTitular";
+            gbTitular.Size = new Size(550, 133);
+            gbTitular.TabIndex = 3;
+            gbTitular.TabStop = false;
+            gbTitular.Text = "Titular de la Reserva";
+            // 
+            // txtTelefonos
+            // 
+            txtTelefonos.Location = new Point(95, 83);
+            txtTelefonos.Name = "txtTelefonos";
+            txtTelefonos.Size = new Size(426, 23);
+            txtTelefonos.TabIndex = 3;
+            txtTelefonos.TextChanged += txtTelefonos_TextChanged;
+            // 
+            // txtNombre
+            // 
+            txtNombre.Location = new Point(95, 42);
+            txtNombre.Name = "txtNombre";
+            txtNombre.Size = new Size(426, 23);
+            txtNombre.TabIndex = 2;
+            txtNombre.TextChanged += txtNombre_TextChanged;
+            // 
+            // lblTelefonos
+            // 
+            lblTelefonos.AutoSize = true;
+            lblTelefonos.Location = new Point(20, 86);
+            lblTelefonos.Name = "lblTelefonos";
+            lblTelefonos.Size = new Size(57, 15);
+            lblTelefonos.TabIndex = 1;
+            lblTelefonos.Text = "Teléfonos";
+            // 
+            // lblNombre
+            // 
+            lblNombre.AutoSize = true;
+            lblNombre.Location = new Point(20, 45);
+            lblNombre.Name = "lblNombre";
+            lblNombre.Size = new Size(51, 15);
+            lblNombre.TabIndex = 0;
+            lblNombre.Text = "Nombre";
+            // 
+            // cmdAceptar
+            // 
+            cmdAceptar.Location = new Point(428, 408);
+            cmdAceptar.Name = "cmdAceptar";
+            cmdAceptar.Size = new Size(134, 42);
+            cmdAceptar.TabIndex = 4;
+            cmdAceptar.Text = "&Aceptar";
+            cmdAceptar.UseVisualStyleBackColor = true;
+            cmdAceptar.Click += cmdAceptar_Click;
             // 
             // frmCabaña
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(629, 450);
-            Controls.Add(lblPago);
-            Controls.Add(panel2);
-            Controls.Add(panel1);
-            Controls.Add(lblTiposs);
-            Controls.Add(mrcTipos);
+            ClientSize = new Size(574, 471);
+            Controls.Add(cmdAceptar);
+            Controls.Add(gbTitular);
+            Controls.Add(gbPago);
+            Controls.Add(gbAdicionales);
+            Controls.Add(gbTipo);
             Name = "frmCabaña";
-            Text = "Reservas de cabañas";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "Reservas de Cabañas";
             Load += frmCabaña_Load;
-            mrcTipos.ResumeLayout(false);
-            mrcTipos.PerformLayout();
-            panel1.ResumeLayout(false);
-            panel1.PerformLayout();
-            panel2.ResumeLayout(false);
-            panel2.PerformLayout();
+            gbTipo.ResumeLayout(false);
+            gbTipo.PerformLayout();
+            gbAdicionales.ResumeLayout(false);
+            gbAdicionales.PerformLayout();
+            gbPago.ResumeLayout(false);
+            gbPago.PerformLayout();
+            gbTitular.ResumeLayout(false);
+            gbTitular.PerformLayout();
             ResumeLayout(false);
-            PerformLayout();
         }
 
         #endregion
 
-        private Panel mrcTipos;
-        private Label lblTipos;
-        private Label label1;
-        private Label lblTiposs;
+        private GroupBox gbTipo;
+        private ComboBox cmbTipo;
+        private Label lblTipo;
         private TextBox txtDias;
         private Label lblDias;
-        private ComboBox lstPersonas;
+        private ComboBox cmbPersonas;
         private Label lblPersonas;
-        private ComboBox lstTipo;
-        private Label lblTipo;
-        private Label lblAdicionales;
-        private Panel panel1;
+        private GroupBox gbAdicionales;
         private CheckBox chkTelevisor;
         private CheckBox chkHeladera;
         private CheckBox chkCocina;
-        private Panel panel2;
-        private Label lblPago;
-        private ComboBox comboBox1;
-        private Label label3;
-        private RadioButton radioButton2;
-        private RadioButton radioButton1;
+        private GroupBox gbPago;
+        private ComboBox cmbTarjeta;
+        private Label lblTarjeta;
+        private RadioButton optTarjeta;
+        private RadioButton optEfectivo;
+        private GroupBox gbTitular;
+        private TextBox txtTelefonos;
+        private TextBox txtNombre;
+        private Label lblTelefonos;
+        private Label lblNombre;
+        private Button cmdAceptar;
     }
 }
